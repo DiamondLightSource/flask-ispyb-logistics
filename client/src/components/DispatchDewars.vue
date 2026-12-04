@@ -147,7 +147,7 @@ export default {
     methods: {
         cycleDispatchDewarView: function() {
             if (this.show_refill) {
-                if (this.refill_dewars.length<this.page*5 || this.page == 4) {
+                if (this.refill_dewars.length<=this.page*5 || this.page == 4) {
                     this.show_refill = false
                     this.show_dispatch = true
                     this.page = 1
@@ -155,7 +155,7 @@ export default {
                     this.page = this.page+1
                 }
             } else {
-                if (this.dispatch_dewars.length<this.page*5 || this.page == 4) {
+                if (this.dispatch_dewars.length<=this.page*5 || this.page == 4) {
                     this.show_dispatch = false
                     this.show_refill = true
                     this.page = 1
